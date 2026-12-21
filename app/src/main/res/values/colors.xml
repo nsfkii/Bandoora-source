@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- BANDOORA: EARTHY CLAY COCOA OAT -->
+
+    <color name="cocoa">#6B5148</color>
+    <color name="cocoa_dark">#4C3933</color>
+    <color name="clay">#B77B65</color>
+    <color name="terracotta">#C8917C</color>
+    <color name="oat">#E8D8C5</color>
+    <color name="cream">#F8F4EC</color>
+    <color name="app_background">#FCFAF6</color>
+
+    <!-- TEXT -->
+    <color name="text_primary">#403631</color>
+    <color name="text_secondary">#897B72</color>
+
+    <!-- COMPONENTS -->
+    <color name="surface_soft">#F0E7DC</color>
+    <color name="divider">#E5D9CC</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- STATUS -->
+    <color name="status_open">#7C8C73</color>
+    <color name="status_open_bg">#E5EBE1</color>
+    <color name="status_closed">#B36D58</color>
+    <color name="location_blue">#1976D2</color>
+
+    <!-- COMPATIBILITY WITH DEFAULT TEMPLATE -->
+    <color name="purple_200">#E8D8C5</color>
+    <color name="purple_500">#6B5148</color>
+    <color name="purple_700">#4C3933</color>
+    <color name="teal_200">#B77B65</color>
+    <color name="teal_700">#6B5148</color>
+    <color name="black">#000000</color>
+
+</resources>

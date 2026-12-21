@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/AdminStatSecondaryCard">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Diarsipkan" android:textColor="@color/text_secondary" android:textSize="11sp" />
+    <TextView android:id="@+id/tvAdminArchived" style="@style/AdminStatValue" />
+</LinearLayout>

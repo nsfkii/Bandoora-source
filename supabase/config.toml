@@ -1,0 +1,10 @@
+# Prepared for local review. Project linkage/deployment is not performed here.
+project_id = "qlwbsvkoppdswutewjgj"
+
+[functions.media-cleanup]
+verify_jwt = true
+
+[functions.notification-dispatcher]
+# The worker uses its own high-entropy secret header, not a user JWT.
+# Never deploy before the secret is configured in Edge Function secrets and Vault.
+verify_jwt = false

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/app_background">
+    <ScrollView android:id="@+id/adminAccountScroll" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:fillViewport="true" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <ImageView android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp"
+                    android:background="@drawable/bg_logo_badge" android:contentDescription="@string/app_name" android:padding="6dp" android:src="@drawable/ic_bandoora_logo" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BANDOORA" android:textColor="@color/cocoa_dark" android:textSize="20sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Akun Administrator" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp"
+                android:id="@+id/adminAccountProfileCard" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="INFORMASI AKUN" android:textColor="@color/text_secondary" android:textSize="10sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvAdminAccountName" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15dp" android:textColor="@color/cocoa_dark" android:textSize="19sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvAdminAccountEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:background="@drawable/bg_category_icon" android:paddingHorizontal="13dp" android:paddingVertical="8dp" android:text="Administrator" android:textColor="@color/cocoa" android:textSize="11sp" android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/adminAccountConnectionState" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="16dp" android:visibility="gone">
+                <TextView android:id="@+id/tvAdminAccountConnectionMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Koneksi internet diperlukan untuk mengakses panel Admin."
+                    android:textColor="@color/cocoa_dark" android:textSize="13sp" />
+                <ProgressBar android:id="@+id/pbAdminAccountRetry" android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center"
+                    android:layout_marginTop="8dp" android:indeterminateTint="@color/cocoa" android:visibility="gone" />
+                <Button android:id="@+id/btnAdminAccountRetry" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp"
+                    android:backgroundTint="@color/cocoa" android:text="Coba lagi" android:textAllCaps="false" android:textColor="@color/white" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/adminAccountVerifyState" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:gravity="center" android:orientation="horizontal" android:padding="12dp" android:visibility="gone">
+                <ProgressBar android:layout_width="20dp" android:layout_height="20dp" android:indeterminateTint="@color/cocoa" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp"
+                    android:text="Memverifikasi akses Admin..." android:textColor="@color/text_secondary" android:textSize="12sp" />
+            </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                android:id="@+id/tvAdminAccountDescription" android:text="Kamu memiliki akses untuk mengelola konten wisata Bandoora." android:textColor="@color/text_secondary" android:textSize="12sp" />
+            <Button android:id="@+id/btnAdminLogout" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="12dp"
+                android:backgroundTint="@color/status_closed" android:text="Keluar dari Akun" android:textAllCaps="false" android:textColor="@color/white" />
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/view_admin_bottom_navigation" />
+</LinearLayout>

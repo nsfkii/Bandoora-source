@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/adminPublicPreviewBanner"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:background="@drawable/bg_category_icon"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:visibility="gone">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pratinjau aplikasi publik"
+            android:textColor="@color/cocoa_dark" android:textSize="12sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp"
+            android:text="Konten tetap mengikuti akses publik. Favorit USER tidak diaktifkan." android:textColor="@color/text_secondary" android:textSize="10sp" />
+    </LinearLayout>
+    <TextView android:id="@+id/btnReturnAdminDashboard" android:layout_width="wrap_content" android:layout_height="48dp"
+        android:clickable="true" android:focusable="true" android:gravity="center" android:minWidth="48dp" android:paddingHorizontal="8dp"
+        android:text="Kembali ke Dashboard Admin" android:textColor="@color/cocoa" android:textSize="11sp" android:textStyle="bold" />
+</LinearLayout>

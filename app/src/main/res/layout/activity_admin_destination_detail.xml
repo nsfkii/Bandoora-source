@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/app_background">
+    <ScrollView android:id="@+id/adminDetailScroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ringkasan Wisata"
+                android:textColor="@color/cocoa_dark" android:textSize="24sp" android:textStyle="bold" />
+            <ProgressBar android:id="@+id/adminDestinationDetailLoading" android:layout_width="36dp" android:layout_height="36dp"
+                android:layout_gravity="center" android:layout_margin="28dp" android:indeterminateTint="@color/cocoa" />
+            <TextView android:id="@+id/adminDestinationDetailError" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card" android:gravity="center" android:padding="20dp"
+                android:text="Destinasi tidak ditemukan atau data tidak tersedia." android:textColor="@color/text_secondary" android:visibility="gone" />
+            <LinearLayout android:id="@+id/adminDestinationDetailContent" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card" android:orientation="vertical" android:padding="18dp" android:visibility="gone">
+                <TextView android:id="@+id/tvAdminDetailName" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/cocoa_dark" android:textSize="22sp" android:textStyle="bold" />
+                <LinearLayout android:id="@+id/adminDetailPhotos" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                    android:text="Informasi Destinasi" android:textColor="@color/cocoa_dark" android:textSize="17sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvAdminDetailStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp" android:lineSpacingExtra="5dp" android:textColor="@color/text_primary" android:textSize="14sp" />
+                <TextView android:id="@+id/tvAdminDetailFields" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:lineSpacingExtra="5dp" android:textColor="@color/text_primary" android:textSize="14sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                    android:text="Deskripsi Wisata" android:textColor="@color/cocoa_dark" android:textSize="17sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                    android:text="Deskripsi singkat:" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                <TextView android:id="@+id/tvAdminDetailShortDescription" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:textColor="@color/text_primary" android:textSize="14sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                    android:text="Deskripsi lengkap:" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                <TextView android:id="@+id/tvAdminDetailFullDescription" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:textColor="@color/text_primary" android:textSize="14sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                    android:text="Informasi Administrasi" android:textColor="@color/cocoa_dark" android:textSize="17sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvAdminDetailAdminFields" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp" android:lineSpacingExtra="5dp" android:textColor="@color/text_primary" android:textSize="14sp" />
+                <Button android:id="@+id/btnAdminEditFuture" android:layout_width="match_parent" android:layout_height="48dp"
+                    android:layout_marginTop="16dp" android:backgroundTint="@color/oat" android:text="Edit Wisata"
+                    android:textAllCaps="false" android:textColor="@color/cocoa_dark" />
+                <Button android:id="@+id/btnAdminPublicationActions" android:layout_width="match_parent" android:layout_height="48dp"
+                    android:layout_marginTop="8dp" android:backgroundTint="@color/cocoa" android:text="Tindakan publikasi"
+                    android:textAllCaps="false" android:textColor="@color/white" />
+            </LinearLayout>
+            <Button android:id="@+id/btnAdminDetailRetry" android:layout_width="match_parent" android:layout_height="48dp"
+                android:layout_marginTop="10dp" android:backgroundTint="@color/cocoa" android:text="Coba lagi"
+                android:textAllCaps="false" android:textColor="@color/white" android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/view_admin_bottom_navigation" />
+</LinearLayout>

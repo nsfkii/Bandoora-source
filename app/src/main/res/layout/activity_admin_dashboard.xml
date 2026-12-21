@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/app_background">
+
+    <ScrollView
+        android:id="@+id/adminDashboardScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="12dp"
+                    android:background="@drawable/bg_logo_badge"
+                    android:contentDescription="@string/app_name"
+                    android:padding="6dp"
+                    android:src="@drawable/ic_bandoora_logo" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="BANDOORA" android:textColor="@color/cocoa_dark" android:textSize="20sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Panel Administrator" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView android:id="@+id/tvAdminGreeting" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="22dp" android:text="Halo, Administrator" android:textColor="@color/cocoa_dark" android:textSize="22sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="3dp" android:text="Ringkasan pengelolaan Bandoora" android:textColor="@color/text_secondary" android:textSize="12sp" />
+
+            <LinearLayout android:id="@+id/adminLoadingState" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="24dp" android:gravity="center" android:orientation="vertical" android:padding="22dp">
+                <ProgressBar android:layout_width="32dp" android:layout_height="32dp" android:indeterminateTint="@color/cocoa" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                    android:text="Memuat ringkasan..." android:textColor="@color/text_secondary" android:textSize="13sp" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/adminErrorState" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="18dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="18dp" android:visibility="gone">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Data dashboard belum tersedia"
+                    android:textColor="@color/cocoa_dark" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvAdminErrorDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+                    android:text="Koneksi internet diperlukan untuk mengakses panel Admin." android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <Button android:id="@+id/btnAdminRetry" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="10dp"
+                    android:backgroundTint="@color/cocoa" android:text="Coba lagi" android:textAllCaps="false" android:textColor="@color/white" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/adminDashboardContent" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:visibility="gone">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp"
+                    android:text="Statistik wisata" android:textColor="@color/cocoa_dark" android:textSize="16sp" android:textStyle="bold" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+                    <include android:id="@+id/cardAdminTotal" layout="@layout/view_admin_stat_total"
+                        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="0" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:orientation="horizontal">
+                    <include android:id="@+id/cardAdminPublished" layout="@layout/view_admin_stat_published" />
+                    <include android:id="@+id/cardAdminDraft" layout="@layout/view_admin_stat_draft" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:orientation="horizontal">
+                    <include android:id="@+id/cardAdminHidden" layout="@layout/view_admin_stat_hidden" />
+                    <include android:id="@+id/cardAdminArchived" layout="@layout/view_admin_stat_archived" />
+                </LinearLayout>
+                <TextView android:id="@+id/tvAdminSupplementaryStats" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:textColor="@color/text_secondary" android:textSize="11sp" />
+                <TextView android:id="@+id/tvAdminDestinationsEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:background="@drawable/bg_card" android:padding="14dp"
+                    android:text="Belum ada data wisata." android:textColor="@color/text_secondary" android:textSize="12sp" android:visibility="gone" />
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp"
+                    android:text="Akses cepat" android:textColor="@color/cocoa_dark" android:textSize="16sp" android:textStyle="bold" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <Button android:id="@+id/btnAdminAddDestination" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1"
+                        android:layout_marginEnd="5dp" android:backgroundTint="@color/cocoa" android:text="Tambah Wisata" android:textAllCaps="false" android:textColor="@color/white" android:textSize="12sp" />
+                    <Button android:id="@+id/btnAdminManageDestinations" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1"
+                        android:layout_marginStart="5dp" android:backgroundTint="@color/oat" android:text="Kelola Wisata" android:textAllCaps="false" android:textColor="@color/cocoa_dark" android:textSize="12sp" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:orientation="horizontal">
+                    <Button android:id="@+id/btnAdminManageFeatured" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1"
+                        android:layout_marginEnd="5dp" android:backgroundTint="@color/oat" android:text="Kelola Unggulan" android:textAllCaps="false" android:textColor="@color/cocoa_dark" android:textSize="12sp" />
+                    <Button android:id="@+id/btnAdminManageMedia" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1"
+                        android:layout_marginStart="5dp" android:backgroundTint="@color/oat" android:text="Kelola Media" android:textAllCaps="false" android:textColor="@color/cocoa_dark" android:textSize="12sp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/btnAdminPublicPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_category_icon"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:gravity="center_vertical"
+                    android:minHeight="64dp"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="10dp">
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:contentDescription="@string/admin_preview_icon"
+                        android:src="@drawable/ic_eye_cocoa" />
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:text="Lihat Aplikasi Publik" android:textColor="@color/cocoa_dark" android:textSize="14sp" android:textStyle="bold" />
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp"
+                            android:text="Pratinjau tampilan untuk pengunjung" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp"
+                    android:text="Aktivitas terbaru" android:textColor="@color/cocoa_dark" android:textSize="16sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvAdminActivityEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:background="@drawable/bg_card" android:padding="16dp"
+                    android:text="Belum ada aktivitas administrator." android:textColor="@color/text_secondary" android:textSize="12sp" android:visibility="gone" />
+                <LinearLayout android:id="@+id/adminActivityList" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:orientation="vertical" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/view_admin_bottom_navigation" />
+</LinearLayout>

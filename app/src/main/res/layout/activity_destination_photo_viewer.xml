@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#1D1917">
+    <TextView android:id="@+id/btnPhotoViewerBack" android:layout_width="match_parent" android:layout_height="56dp"
+        android:gravity="center_vertical" android:paddingHorizontal="20dp" android:text="‹  Kembali"
+        android:textColor="@color/cream" android:textSize="15sp" android:textStyle="bold" />
+    <FrameLayout android:id="@+id/photoViewerFrame" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:background="#1D1917">
+        <com.example.bandoora.ZoomablePhotoImageView android:id="@+id/ivPhotoViewer" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:contentDescription="Foto destinasi. Cubit untuk memperbesar, ketuk dua kali untuk zoom, geser saat diperbesar untuk melihat bagian lain." android:scaleType="matrix" />
+        <TextView android:id="@+id/tvPhotoViewerFallback" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:gravity="center" android:padding="24dp" android:text="Foto tidak dapat dimuat"
+            android:textColor="@color/cream" android:textSize="14sp" />
+    </FrameLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical"
+        android:orientation="horizontal" android:paddingHorizontal="20dp" android:paddingVertical="12dp">
+        <Button android:id="@+id/btnPhotoViewerPrevious" android:layout_width="56dp" android:layout_height="48dp"
+            android:backgroundTint="@color/cocoa" android:text="‹" android:textColor="@color/white" android:textSize="22sp" />
+        <TextView android:id="@+id/tvPhotoViewerPosition" android:layout_width="0dp" android:layout_height="48dp"
+            android:layout_weight="1" android:gravity="center" android:textColor="@color/cream" android:textSize="13sp" />
+        <Button android:id="@+id/btnPhotoViewerNext" android:layout_width="56dp" android:layout_height="48dp"
+            android:backgroundTint="@color/cocoa" android:text="›" android:textColor="@color/white" android:textSize="22sp" />
+    </LinearLayout>
+</LinearLayout>

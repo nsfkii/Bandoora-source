@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/app_background">
+    <ScrollView android:id="@+id/adminFeaturedScroll" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Kelola Unggulan" android:textColor="@color/cocoa_dark" android:textSize="24sp" android:textStyle="bold" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                android:background="@drawable/bg_featured_capacity" android:orientation="vertical" android:padding="16dp">
+                <TextView android:id="@+id/tvFeaturedCapacity" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="0 dari 5 unggulan" android:textColor="@color/cream" android:textSize="20sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvFeaturedCapacityHelper" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp" android:text="5 slot tersedia" android:textColor="@color/oat" android:textSize="12sp" />
+                <LinearLayout android:id="@+id/featuredCapacityIndicators" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:orientation="horizontal" android:importantForAccessibility="yes" />
+            </LinearLayout>
+            <EditText android:id="@+id/etFeaturedSearch" android:layout_width="match_parent" android:layout_height="48dp"
+                android:layout_marginTop="12dp" android:background="@drawable/bg_search_bar" android:hint="Cari nama, wilayah, atau kategori"
+                android:imeOptions="actionSearch" android:inputType="text" android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:singleLine="true" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="14sp" />
+            <LinearLayout android:id="@+id/adminFeaturedLoading" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:orientation="horizontal" android:padding="24dp">
+                <ProgressBar android:layout_width="28dp" android:layout_height="28dp" android:indeterminateTint="@color/cocoa" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp"
+                    android:text="Memverifikasi akses dan memuat data..." android:textColor="@color/text_secondary" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/adminFeaturedError" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card" android:gravity="center" android:orientation="vertical" android:padding="18dp" android:visibility="gone">
+                <TextView android:id="@+id/tvAdminFeaturedError" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:text="Data unggulan belum dapat dimuat." android:textColor="@color/cocoa_dark" android:textSize="14sp" />
+                <Button android:id="@+id/btnAdminFeaturedRetry" android:layout_width="match_parent" android:layout_height="48dp"
+                    android:layout_marginTop="8dp" android:backgroundTint="@color/cocoa" android:text="Coba lagi"
+                    android:textAllCaps="false" android:textColor="@color/white" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/adminFeaturedContent" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:visibility="gone">
+                <TextView android:id="@+id/tvFeaturedSearchEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card" android:gravity="center" android:padding="14dp"
+                    android:text="Tidak ada wisata yang cocok dengan pencarian." android:textColor="@color/text_secondary" android:visibility="gone" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+                    android:text="Wisata unggulan" android:textColor="@color/cocoa_dark" android:textSize="17sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp"
+                    android:text="Gunakan tombol panah untuk mengubah urutan." android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tvFeaturedEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card" android:gravity="center" android:padding="14dp"
+                    android:text="Belum ada wisata unggulan." android:textColor="@color/text_secondary" android:visibility="gone" />
+                <LinearLayout android:id="@+id/adminFeaturedRows" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:orientation="vertical" />
+                <LinearLayout android:id="@+id/featuredEmptySlots" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp" android:orientation="horizontal" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+                    android:text="Wisata dipublikasikan lainnya" android:textColor="@color/cocoa_dark" android:textSize="17sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvFeaturedEligibleEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card" android:gravity="center" android:padding="14dp"
+                    android:text="Tidak ada wisata dipublikasikan lain yang dapat ditambahkan." android:textColor="@color/text_secondary" android:visibility="gone" />
+                <LinearLayout android:id="@+id/adminFeaturedEligibleRows" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:orientation="vertical" android:paddingBottom="12dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/view_admin_bottom_navigation" />
+</LinearLayout>

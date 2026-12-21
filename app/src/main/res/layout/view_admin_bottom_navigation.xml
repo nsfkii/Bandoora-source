@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/adminBottomNavigation"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@color/white"
+    android:elevation="8dp"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <LinearLayout android:id="@+id/navAdminDashboard" style="@style/AdminNavItem">
+        <ImageView android:id="@+id/iconAdminDashboard" style="@style/AdminNavIcon" android:src="@drawable/ic_admin_dashboard" />
+        <TextView android:id="@+id/labelAdminDashboard" style="@style/AdminNavLabel" android:text="Dashboard" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/navAdminDestinations" style="@style/AdminNavItem">
+        <ImageView android:id="@+id/iconAdminDestinations" style="@style/AdminNavIcon" android:src="@drawable/ic_admin_destination" />
+        <TextView android:id="@+id/labelAdminDestinations" style="@style/AdminNavLabel" android:text="Wisata" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/navAdminFeatured" style="@style/AdminNavItem">
+        <ImageView android:id="@+id/iconAdminFeatured" style="@style/AdminNavIcon" android:src="@drawable/ic_admin_featured" />
+        <TextView android:id="@+id/labelAdminFeatured" style="@style/AdminNavLabel" android:text="Unggulan" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/navAdminAccount" style="@style/AdminNavItem">
+        <ImageView android:id="@+id/iconAdminAccount" style="@style/AdminNavIcon" android:src="@drawable/ic_admin_account" />
+        <TextView android:id="@+id/labelAdminAccount" style="@style/AdminNavLabel" android:text="Akun" />
+    </LinearLayout>
+</LinearLayout>

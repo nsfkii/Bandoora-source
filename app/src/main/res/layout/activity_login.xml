@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/loginScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="26dp"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:layout_marginTop="55dp"
+            android:background="@drawable/bg_logo_badge"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_bandoora_logo"
+            android:contentDescription="@string/app_name"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Selamat Datang"
+            android:textColor="@color/cocoa_dark"
+            android:textSize="25sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Masuk ke akun Bandoora untuk menjelajahi destinasi wisata Bandung Raya."
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="19dp"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/bg_card">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Email"
+                android:textColor="@color/cocoa_dark"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+            <EditText
+                android:id="@+id/etLoginEmail"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="7dp"
+                android:paddingHorizontal="13dp"
+                android:background="@drawable/bg_search_bar"
+                android:hint="Masukkan email"
+                android:inputType="textEmailAddress"
+                android:singleLine="true"
+                android:textSize="13sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="17dp"
+                android:text="Password"
+                android:textColor="@color/cocoa_dark"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="7dp">
+                <EditText
+                    android:id="@+id/etLoginPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingStart="13dp"
+                    android:paddingEnd="58dp"
+                    android:background="@drawable/bg_search_bar"
+                    android:hint="Masukkan password"
+                    android:inputType="textPassword"
+                    android:singleLine="true"
+                    android:textSize="13sp"/>
+                <ImageButton
+                    android:id="@+id/btnLoginPasswordVisibility"
+                    android:layout_width="48dp"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="end|center_vertical"
+                    android:minWidth="48dp"
+                    android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:contentDescription="Lihat password"
+                    android:src="@drawable/ic_visibility"
+                    android:tint="@color/cocoa"
+                    android:scaleType="center" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/btnForgotPassword"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="end|center_vertical"
+                android:foreground="?attr/selectableItemBackground"
+                android:text="Lupa password?"
+                android:textColor="@color/clay"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/tvLoginMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="#B04B42"
+                android:textSize="11sp"/>
+
+            <TextView
+                android:id="@+id/btnResendLoginOtp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="end"
+                android:text="Kirim ulang kode verifikasi"
+                android:textColor="@color/clay"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:clickable="true"
+                android:focusable="true"
+                android:visibility="gone"/>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="17dp"
+                >
+                <Button
+                    android:id="@+id/btnLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:backgroundTint="@color/cocoa"
+                    android:text="@string/auth_login_button"
+                    android:textColor="@color/white"
+                    android:textAllCaps="false"
+                    android:textSize="14sp" />
+
+                <LinearLayout
+                    android:id="@+id/loginLoadingFeedback"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:clickable="false"
+                    android:focusable="false"
+                    android:visibility="gone">
+                    <ProgressBar
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:indeterminateTint="@color/white" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="@string/auth_login_loading"
+                        android:textColor="@color/white"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </FrameLayout>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btnGoRegister"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:foreground="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:text="Belum punya akun? Daftar sekarang"
+            android:textColor="@color/clay"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="25dp"
+            android:text="BANDOORA • PANDUAN WISATA BANDUNG"
+            android:textColor="@color/text_secondary"
+            android:textSize="9sp"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/app_background">
+    <ScrollView android:id="@+id/adminReferenceMediaScroll" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingStart="28dp" android:paddingEnd="28dp" android:paddingTop="24dp" android:paddingBottom="20dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Kelola Media" android:textColor="@color/cocoa_dark" android:textSize="26sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp"
+                android:text="Foto representatif wilayah dan kategori" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            <TextView android:id="@+id/tvReferenceMediaSummary" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:background="@drawable/bg_featured_capacity" android:padding="16dp"
+                android:text="Memuat ringkasan foto…" android:textColor="@color/cream" android:textSize="16sp" android:textStyle="bold" />
+            <com.google.android.material.tabs.TabLayout android:id="@+id/adminReferenceMediaTabs"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                android:background="@color/app_background" app:tabIndicatorColor="@color/cocoa" app:tabSelectedTextColor="@color/cocoa_dark"
+                app:tabTextColor="@color/text_secondary" />
+            <LinearLayout android:id="@+id/referenceMediaLoading" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:orientation="horizontal" android:padding="28dp">
+                <ProgressBar android:layout_width="26dp" android:layout_height="26dp" android:indeterminateTint="@color/cocoa" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp"
+                    android:text="Memverifikasi Admin dan memuat media…" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/referenceMediaError" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card" android:gravity="center" android:orientation="vertical" android:padding="18dp" android:visibility="gone">
+                <TextView android:id="@+id/tvReferenceMediaError" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:text="Media belum dapat dimuat." android:textColor="@color/cocoa_dark" android:textSize="14sp" />
+                <Button android:id="@+id/btnReferenceMediaRetry" android:layout_width="match_parent" android:layout_height="48dp"
+                    android:layout_marginTop="8dp" android:backgroundTint="@color/cocoa" android:text="Coba lagi"
+                    android:textAllCaps="false" android:textColor="@color/white" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/referenceMediaContent" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:visibility="gone">
+                <ProgressBar android:id="@+id/referenceMediaOperationProgress" android:layout_width="26dp" android:layout_height="26dp"
+                    android:layout_gravity="center_horizontal" android:indeterminateTint="@color/cocoa" android:visibility="gone" />
+                <TextView android:id="@+id/referenceMediaUnavailableHint" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:text="Pengelolaan foto belum diaktifkan pada layanan ini."
+                    android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <LinearLayout android:id="@+id/referenceMediaCleanupPanel" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:background="@drawable/bg_card" android:gravity="center_vertical"
+                    android:orientation="horizontal" android:padding="10dp" android:visibility="gone">
+                    <TextView android:id="@+id/tvReferenceMediaCleanup" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <Button android:id="@+id/btnReferenceMediaCleanupRetry" android:layout_width="wrap_content" android:layout_height="48dp"
+                        android:backgroundTint="@color/cocoa" android:text="Coba lagi" android:textAllCaps="false"
+                        android:textColor="@color/white" android:visibility="gone" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/referenceMediaRecoveryPanel" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:background="@drawable/bg_card" android:orientation="vertical"
+                    android:padding="10dp" android:visibility="gone" />
+                <TextView android:id="@+id/referenceMediaEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp" android:background="@drawable/bg_card" android:gravity="center" android:padding="18dp"
+                    android:text="Data media tidak tersedia." android:textColor="@color/text_secondary" android:visibility="gone" />
+                <GridLayout android:id="@+id/adminReferenceMediaCards" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp" android:columnCount="2" android:useDefaultMargins="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/view_admin_bottom_navigation" />
+</LinearLayout>

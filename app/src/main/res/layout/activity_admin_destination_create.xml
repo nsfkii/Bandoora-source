@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/app_background">
+    <ScrollView android:id="@+id/adminDraftScroll" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+            <TextView android:id="@+id/tvDraftTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Tambah Wisata" android:textColor="@color/cocoa_dark" android:textSize="24sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvDraftProgress" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="5dp" android:text="Langkah 1 dari 4 · Informasi Dasar" android:textColor="@color/cocoa" android:textStyle="bold" />
+            <LinearLayout android:id="@+id/draftStepProgress" android:layout_width="match_parent" android:layout_height="6dp"
+                android:layout_marginTop="9dp" android:orientation="horizontal">
+                <View android:id="@+id/draftProgressSegment1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/cocoa" />
+                <View android:layout_width="4dp" android:layout_height="1dp" />
+                <View android:id="@+id/draftProgressSegment2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/divider" />
+                <View android:layout_width="4dp" android:layout_height="1dp" />
+                <View android:id="@+id/draftProgressSegment3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/divider" />
+                <View android:layout_width="4dp" android:layout_height="1dp" />
+                <View android:id="@+id/draftProgressSegment4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/divider" />
+            </LinearLayout>
+            <ProgressBar android:id="@+id/adminDraftLoading" android:layout_width="34dp" android:layout_height="34dp"
+                android:layout_gravity="center" android:layout_margin="20dp" android:indeterminateTint="@color/cocoa" android:visibility="gone" />
+            <LinearLayout android:id="@+id/adminDraftGate" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="16dp" android:visibility="gone">
+                <TextView android:id="@+id/tvAdminDraftGateMessage" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Koneksi internet diperlukan untuk mengakses panel Admin." android:textColor="@color/cocoa_dark" android:textSize="14sp" />
+                <Button android:id="@+id/btnAdminDraftRetryAccess" android:layout_width="match_parent" android:layout_height="48dp"
+                    android:layout_marginTop="10dp" android:backgroundTint="@color/cocoa" android:text="Coba lagi" android:textAllCaps="false" android:textColor="@color/white" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/adminDraftContent" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:visibility="gone">
+                <LinearLayout android:id="@+id/adminDraftStep1" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15dp" android:text="Informasi utama destinasi" android:textColor="@color/text_secondary" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Nama wisata *" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <EditText android:id="@+id/etDraftName" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="5dp"
+                        android:background="@drawable/bg_search_bar" android:hint="Contoh: Taman Balai Kota Bandung" android:inputType="textCapSentences" android:paddingHorizontal="14dp" android:saveEnabled="false" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Deskripsi singkat *" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <EditText android:id="@+id/etDraftShortDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:layout_marginTop="5dp"
+                        android:background="@drawable/bg_search_bar" android:gravity="top" android:hint="Ringkasan singkat untuk pengunjung" android:inputType="textCapSentences|textMultiLine" android:padding="14dp" android:saveEnabled="false" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Deskripsi lengkap *" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <EditText android:id="@+id/etDraftFullDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="145dp" android:layout_marginTop="5dp"
+                        android:background="@drawable/bg_search_bar" android:gravity="top" android:hint="Informasi lengkap mengenai destinasi" android:inputType="textCapSentences|textMultiLine" android:padding="14dp" android:saveEnabled="false" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/adminDraftStep2" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15dp" android:text="Wilayah *" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <Spinner android:id="@+id/spDraftRegion" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="5dp" android:background="@drawable/bg_search_bar" android:paddingHorizontal="12dp" android:saveEnabled="false" />
+                    <TextView android:id="@+id/tvDraftRegionError" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/status_closed" android:textSize="12sp" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Kategori *" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <Spinner android:id="@+id/spDraftCategory" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="5dp" android:background="@drawable/bg_search_bar" android:paddingHorizontal="12dp" android:saveEnabled="false" />
+                    <TextView android:id="@+id/tvDraftCategoryError" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/status_closed" android:textSize="12sp" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Alamat lengkap *" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <EditText android:id="@+id/etDraftAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:layout_marginTop="5dp"
+                        android:background="@drawable/bg_search_bar" android:gravity="top" android:hint="Alamat lokasi wisata" android:inputType="textCapSentences|textMultiLine" android:padding="14dp" android:saveEnabled="false" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Koordinat (opsional)" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="Koordinat membantu menampilkan peta dan rekomendasi wisata terdekat. Isi keduanya atau biarkan kosong." android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:orientation="horizontal">
+                        <EditText android:id="@+id/etDraftLatitude" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:layout_marginEnd="6dp" android:background="@drawable/bg_search_bar" android:hint="Latitude" android:inputType="numberDecimal|numberSigned" android:paddingHorizontal="12dp" android:saveEnabled="false" />
+                        <EditText android:id="@+id/etDraftLongitude" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:layout_marginStart="6dp" android:background="@drawable/bg_search_bar" android:hint="Longitude" android:inputType="numberDecimal|numberSigned" android:paddingHorizontal="12dp" android:saveEnabled="false" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/tvDraftCoordinateError" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/status_closed" android:textSize="12sp" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/adminDraftStep3" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                    <TextView android:id="@+id/tvDraftPhotoNote" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Pilih foto untuk pratinjau lokal. Foto pilihan belum dapat disimpan ke akun dan harus dihapus sebelum menyimpan perubahan wisata." android:textColor="@color/text_secondary" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Foto utama" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <FrameLayout android:id="@+id/draftMainPhotoFrame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:background="@drawable/bg_card" android:clipToOutline="true">
+                        <ImageView android:id="@+id/ivDraftMainPhoto" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="Pratinjau foto utama" android:scaleType="centerCrop" />
+                        <TextView android:id="@+id/tvDraftMainPhotoState" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|start" android:layout_margin="8dp" android:background="@drawable/bg_category_icon" android:paddingHorizontal="8dp" android:paddingVertical="4dp" android:text="Slot belum diisi" android:textColor="@color/cocoa_dark" android:textSize="11sp" />
+                    </FrameLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnDraftPickMainPhoto" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Pilih foto utama" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnDraftRemoveMainPhoto" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Hapus" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/tvDraftPhotoPreparing" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" android:text="Menyiapkan foto…" android:textColor="@color/cocoa" />
+                    <ProgressBar android:id="@+id/progressDraftPhoto" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:visibility="gone" android:indeterminate="true" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Galeri · maksimal 3 foto" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <LinearLayout android:id="@+id/draftGalleryPhotoSlots" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" />
+                    <LinearLayout android:id="@+id/draftMediaRecovery" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/adminDraftStep4" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15dp" android:text="Jenis harga *" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <Spinner android:id="@+id/spDraftPriceType" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="5dp" android:background="@drawable/bg_search_bar" android:paddingHorizontal="12dp" android:saveEnabled="false" />
+                    <TextView android:id="@+id/tvDraftPriceTypeError" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/status_closed" android:textSize="12sp" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Informasi harga" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <EditText android:id="@+id/etDraftPriceInformation" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="60dp" android:layout_marginTop="5dp" android:background="@drawable/bg_search_bar" android:hint="Contoh: tiket masuk, jika berbayar" android:inputType="textCapSentences|textMultiLine" android:padding="14dp" android:saveEnabled="false" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Fasilitas yang tersedia" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <LinearLayout android:id="@+id/draftFacilities" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Jam operasional (opsional)" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <EditText android:id="@+id/etDraftOperatingHours" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="5dp" android:background="@drawable/bg_search_bar" android:hint="Contoh: setiap hari, 09.00–17.00" android:inputType="textCapSentences" android:paddingHorizontal="14dp" android:saveEnabled="false" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Status operasional *" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                    <Spinner android:id="@+id/spDraftOperationalStatus" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="5dp" android:background="@drawable/bg_search_bar" android:paddingHorizontal="12dp" android:saveEnabled="false" />
+                    <TextView android:id="@+id/tvDraftOperationalError" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/status_closed" android:textSize="12sp" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/adminDraftPreview" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                    <FrameLayout android:id="@+id/draftPreviewMainPhotoFrame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_card" android:clipToOutline="true">
+                        <ImageView android:id="@+id/ivDraftPreviewMainPhoto" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="Pratinjau foto utama" android:scaleType="centerCrop" />
+                        <TextView android:id="@+id/tvDraftPreviewMainState" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|start" android:layout_margin="8dp" android:background="@drawable/bg_category_icon" android:paddingHorizontal="8dp" android:paddingVertical="4dp" android:text="Slot belum diisi" android:textColor="@color/cocoa_dark" android:textSize="11sp" />
+                    </FrameLayout>
+                    <TextView android:id="@+id/tvDraftPreviewPhotoNote" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <LinearLayout android:id="@+id/draftPreviewGalleryPhotos" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" />
+                    <LinearLayout android:id="@+id/draftPreviewMediaRecovery" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="15dp">
+                        <TextView android:id="@+id/tvDraftPreviewName" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/cocoa_dark" android:textSize="20sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/tvDraftPreviewStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:background="@drawable/bg_category_icon" android:paddingHorizontal="10dp" android:paddingVertical="5dp" android:text="DRAFT" android:textColor="@color/cocoa" android:textStyle="bold" />
+                        <TextView android:id="@+id/tvDraftPreviewRegionCategory" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="@color/text_secondary" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="15dp">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Deskripsi" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                        <TextView android:id="@+id/tvDraftPreviewShort" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:textColor="@color/text_primary" />
+                        <TextView android:id="@+id/tvDraftPreviewFull" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="@color/text_secondary" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="15dp">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lokasi" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                        <TextView android:id="@+id/tvDraftPreviewAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:textColor="@color/text_primary" />
+                        <TextView android:id="@+id/tvDraftPreviewCoordinates" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:textColor="@color/text_secondary" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="15dp">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Informasi kunjungan" android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                        <TextView android:id="@+id/tvDraftPreviewPrice" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:textColor="@color/text_primary" />
+                        <TextView android:id="@+id/tvDraftPreviewPriceInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:textColor="@color/text_secondary" />
+                        <TextView android:id="@+id/tvDraftPreviewFacilities" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="@color/text_primary" />
+                        <TextView android:id="@+id/tvDraftPreviewHours" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:textColor="@color/text_secondary" />
+                        <TextView android:id="@+id/tvDraftPreviewOperational" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:textColor="@color/text_secondary" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/tvDraftSaveMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="@color/cocoa_dark" android:visibility="gone" />
+                    <ProgressBar android:id="@+id/draftSaveProgress" android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:layout_marginTop="10dp" android:indeterminateTint="@color/cocoa" android:visibility="gone" />
+                    <TextView android:id="@+id/tvDraftSaveProgress" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textColor="@color/text_secondary" android:visibility="gone" />
+                    <Button android:id="@+id/btnDraftPreviewBack" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="10dp" android:backgroundTint="@color/oat" android:text="Kembali mengedit" android:textAllCaps="false" android:textColor="@color/cocoa_dark" />
+                    <Button android:id="@+id/btnDraftSave" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:backgroundTint="@color/cocoa" android:text="Simpan Draft" android:textAllCaps="false" android:textColor="@color/white" />
+                    <Button android:id="@+id/btnDraftReconcile" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:backgroundTint="@color/clay" android:text="Periksa status" android:textAllCaps="false" android:textColor="@color/white" android:visibility="gone" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/draftNavigationRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:orientation="horizontal">
+                    <Button android:id="@+id/btnDraftPrevious" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="5dp" android:backgroundTint="@color/oat" android:text="Sebelumnya" android:textAllCaps="false" android:textColor="@color/cocoa_dark" android:visibility="gone" />
+                    <Button android:id="@+id/btnDraftNext" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginStart="5dp" android:backgroundTint="@color/cocoa" android:text="Berikutnya" android:textAllCaps="false" android:textColor="@color/white" />
+                    <Button android:id="@+id/btnDraftPreview" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginStart="5dp" android:backgroundTint="@color/cocoa" android:text="Pratinjau" android:textAllCaps="false" android:textColor="@color/white" android:visibility="gone" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/view_admin_bottom_navigation" />
+</LinearLayout>

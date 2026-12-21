@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/notificationRoot"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/app_background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:gravity="center_vertical" android:paddingHorizontal="16dp">
+        <ImageButton android:id="@+id/btnNotificationBack" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_arrow_back_cocoa"
+            android:tint="@color/cocoa" android:contentDescription="Kembali" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Notifikasi" android:textColor="@color/cocoa_dark" android:textSize="21sp" android:textStyle="bold" />
+        <TextView android:id="@+id/btnNotificationMarkAll" android:layout_width="wrap_content" android:layout_height="48dp"
+            android:gravity="center" android:paddingHorizontal="8dp" android:text="Tandai semua sudah dibaca"
+            android:textColor="@color/cocoa" android:textSize="11sp" android:contentDescription="Tandai semua sudah dibaca" />
+    </LinearLayout>
+    <TextView android:id="@+id/tvNotificationState" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingHorizontal="20dp" android:paddingVertical="8dp" android:textColor="@color/text_secondary" android:textSize="12sp" />
+    <ProgressBar android:id="@+id/pbNotifications" android:layout_width="32dp" android:layout_height="32dp"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="12dp" android:visibility="gone" />
+    <ScrollView android:id="@+id/notificationScroll" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:fillViewport="true" android:scrollbars="none">
+        <LinearLayout android:id="@+id/notificationList" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp" />
+    </ScrollView>
+    <Button android:id="@+id/btnNotificationRetry" android:layout_width="match_parent" android:layout_height="48dp"
+        android:layout_marginHorizontal="20dp" android:layout_marginBottom="12dp" android:backgroundTint="@color/cocoa"
+        android:text="Coba lagi" android:textColor="@color/white" android:textAllCaps="false" android:visibility="gone" />
+</LinearLayout>

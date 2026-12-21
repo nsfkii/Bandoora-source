@@ -1,0 +1,43 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.kotlin/
+.tmp/
+supabase/.temp/
+.DS_Store
+build/
+captures/
+.externalNativeBuild
+.cxx
+local.properties
+/app/google-services.json
+
+# Local environment and secret configuration
+.env
+.env.*
+!.env.example
+google-services.json
+credentials.json
+*-credentials.json
+*service-account*.json
+firebase-adminsdk*.json
+
+# Signing keys and signing credentials (keep outside source control)
+*.jks
+*.jceks
+*.ks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+key.properties
+signing.properties
+keystore.properties
+credentials.properties
+release-signing.properties
+
+# Generated release packages are reviewed and distributed separately
+*.apk
+*.aab

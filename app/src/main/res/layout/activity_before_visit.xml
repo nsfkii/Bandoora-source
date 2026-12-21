@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/beforeVisitScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/btnBackBeforeVisit"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center_vertical"
+            android:text="‹  Kembali"
+            android:textColor="@color/cocoa"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Sebelum Berkunjung"
+            android:textColor="@color/cocoa_dark"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvBeforeVisitDestination"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ringkasan informasi destinasi"
+                android:textColor="@color/cocoa"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="18dp" android:text="Lokasi" android:textColor="@color/text_secondary"
+                android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvBeforeVisitLocation" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/text_primary"
+                android:textSize="14sp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="Harga tiket" android:textColor="@color/text_secondary"
+                android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvBeforeVisitPrice" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/text_primary"
+                android:textSize="14sp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="Operasional" android:textColor="@color/text_secondary"
+                android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvBeforeVisitStatus" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/cocoa"
+                android:textSize="14sp" android:textStyle="bold" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="Jam operasional" android:textColor="@color/text_secondary"
+                android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvBeforeVisitHours" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/text_primary"
+                android:textSize="14sp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="Fasilitas" android:textColor="@color/text_secondary"
+                android:textSize="11sp" android:textStyle="bold" />
+            <LinearLayout android:id="@+id/beforeVisitFacilities" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp" android:orientation="vertical" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_category_icon"
+            android:padding="14dp"
+            android:text="Jam dan harga dapat berubah. Konfirmasi kembali kepada pengelola sebelum berkunjung."
+            android:textColor="@color/cocoa_dark"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

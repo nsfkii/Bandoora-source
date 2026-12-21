@@ -1,0 +1,5 @@
+<resources>
+    <item name="public_photo_image" type="id" />
+    <item name="public_photo_fallback" type="id" />
+    <item name="public_reference_photo_fallback" type="id" />
+</resources>

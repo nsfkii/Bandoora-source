@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/app_background">
+    <ScrollView android:id="@+id/adminDestinationsScroll" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Kelola Wisata" android:textColor="@color/cocoa_dark" android:textSize="24sp" android:textStyle="bold" />
+            <Button android:id="@+id/btnAdminAddFromList" android:layout_width="match_parent" android:layout_height="48dp"
+                android:layout_marginTop="12dp" android:backgroundTint="@color/cocoa" android:text="Tambah Wisata"
+                android:textAllCaps="false" android:textColor="@color/white" />
+            <EditText android:id="@+id/etAdminDestinationSearch" android:layout_width="match_parent" android:layout_height="52dp"
+                android:layout_marginTop="12dp" android:background="@drawable/bg_search_bar" android:hint="Cari nama, wilayah, atau kategori"
+                android:imeOptions="actionSearch" android:inputType="text" android:paddingHorizontal="14dp" android:singleLine="true"
+                android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                android:text="Wilayah" android:textColor="@color/text_secondary" android:textSize="12sp" />
+            <Spinner android:id="@+id/spAdminRegion" android:layout_width="match_parent" android:layout_height="48dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Kategori"
+                android:textColor="@color/text_secondary" android:textSize="12sp" />
+            <Spinner android:id="@+id/spAdminCategory" android:layout_width="match_parent" android:layout_height="48dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Status publikasi"
+                android:textColor="@color/text_secondary" android:textSize="12sp" />
+            <Spinner android:id="@+id/spAdminStatus" android:layout_width="match_parent" android:layout_height="48dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Urutkan"
+                android:textColor="@color/text_secondary" android:textSize="12sp" />
+            <Spinner android:id="@+id/spAdminSort" android:layout_width="match_parent" android:layout_height="48dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <TextView android:id="@+id/tvAdminDestinationCount" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:textColor="@color/cocoa_dark" android:textStyle="bold" />
+                <ImageButton android:id="@+id/btnAdminResetFilters" android:layout_width="48dp" android:layout_height="48dp"
+                    android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Reset semua filter"
+                    android:padding="13dp" android:scaleType="fitCenter" android:src="@drawable/ic_filter_reset_cocoa" android:tint="@color/cocoa" />
+                <ImageButton android:id="@+id/btnAdminRefreshDestinations" android:layout_width="48dp" android:layout_height="48dp"
+                    android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Muat ulang daftar wisata"
+                    android:padding="13dp" android:scaleType="fitCenter" android:src="@drawable/ic_refresh_cocoa" android:tint="@color/cocoa" />
+            </LinearLayout>
+            <ProgressBar android:id="@+id/adminDestinationsLoading" android:layout_width="36dp" android:layout_height="36dp"
+                android:layout_gravity="center" android:layout_margin="24dp" android:indeterminateTint="@color/cocoa" />
+            <LinearLayout android:id="@+id/adminDestinationsError" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card" android:gravity="center" android:orientation="vertical" android:padding="18dp" android:visibility="gone">
+                <TextView android:id="@+id/tvAdminDestinationsError" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center"
+                    android:text="Data wisata Admin belum dapat dimuat." android:textColor="@color/cocoa_dark" android:textSize="14sp" />
+                <Button android:id="@+id/btnAdminRetryDestinations" android:layout_width="match_parent" android:layout_height="48dp"
+                    android:layout_marginTop="8dp" android:backgroundTint="@color/cocoa" android:text="Coba lagi"
+                    android:textAllCaps="false" android:textColor="@color/white" />
+            </LinearLayout>
+            <TextView android:id="@+id/adminDestinationsEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card" android:gravity="center" android:padding="20dp"
+                android:text="Belum ada destinasi yang sesuai." android:textColor="@color/text_secondary" android:visibility="gone" />
+            <LinearLayout android:id="@+id/adminDestinationRows" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingBottom="12dp" />
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/view_admin_bottom_navigation" />
+</LinearLayout>
