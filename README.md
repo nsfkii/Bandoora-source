@@ -344,7 +344,7 @@ Seluruh anggota berbagi kontribusi pada pengembangan proyek dan aplikasi Bandoor
 
 - [Cakupan snapshot source publik dan pengecualian](docs/PUBLIC_SOURCE_SCOPE.md)
 - [Ringkasan arsitektur backend Supabase](supabase/README.md)
-- **Manual Book:** disiapkan pada pekerjaan handover Phase 5.5 berikutnya; belum diterbitkan.
+- **Manual Book:** Dalam tahap pengerjaan; belum diterbitkan.
 - Email resmi Bandoora: [bandoora0101@gmail.com](mailto:bandoora0101@gmail.com)
 - Kontak Tim Bandoora: [difkijunaedi31@gmail.com](mailto:difkijunaedi31@gmail.com), [nurulhidayah071205@gmail.com](mailto:nurulhidayah071205@gmail.com), [anggraenitiaa3@gmail.com](mailto:anggraenitiaa3@gmail.com)
 
