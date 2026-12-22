@@ -330,7 +330,7 @@ Biaya distribusi Phase 5.4 yang diterima adalah **Rp0**. Ketersediaan file unduh
 
 ## Tim dan konteks akademik
 
-Bandoora dikembangkan dalam konteks akademik **STMIK BANDUNG**, Program Studi **Sistem Informasi**, pada mata kuliah **Pemrograman Mobile** dengan dosen **Tantra S.Kom**. Kelompok proyek: **Wisata - Bandoora**.
+Bandoora dikembangkan dalam konteks akademik **STMIK BANDUNG**, Program Studi **Sistem Informasi**, pada mata kuliah **Pemrograman Mobile** dengan dosen **Tantra S.Kom**. Kelompok proyek: **Kelompok 1-Wisata - Bandoora**.
 
 | Nama |
 | --- |
