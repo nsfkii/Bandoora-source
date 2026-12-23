@@ -97,7 +97,7 @@ Empat tangkapan PNG berikut berasal dari signed R1 pada Xiaomi. Masing-masing me
 
 <table>
   <tr>
-    <td align="center"><img src="docs/assets/screenshots/bandoora-guest-catalog.png" alt="Katalog destinasi publik Bandoora dengan placeholder foto" width="220" /><br /><em>Katalog</em></td>
+    <td align="center"><img src="docs/assets/screenshots/bandoora-guest-catalog.png" alt="Katalog destinasi publik Bandoora dengan placeholder foto" width="220" /><br /><em>Halaman Destinasi</em></td>
     <td align="center"><img src="docs/assets/screenshots/bandoora-guest-search.png" alt="Pencarian destinasi publik Bandoora dengan keyboard tampil" width="220" /><br /><em>Pencarian</em></td>
   </tr>
   <tr>
