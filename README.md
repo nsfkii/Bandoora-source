@@ -338,7 +338,7 @@ Bandoora dikembangkan dalam konteks akademik **STMIK BANDUNG**, Program Studi **
 | Tia Anggraeni |
 | Difki Junaedi |
 
-Seluruh anggota berbagi kontribusi pada pengembangan proyek dan aplikasi Bandoora, pengumpulan informasi dan media destinasi wisata, serta penyusunan Manual Book. Tidak ada pembagian tanggung jawab individual atau jabatan kepemimpinan yang dinyatakan.
+Seluruh anggota berbagi kontribusi pada pengembangan proyek dan aplikasi Bandoora, pengumpulan informasi, media destinasi wisata, dan penyusunan Manual Book. Tidak ada pembagian tanggung jawab individual atau jabatan kepemimpinan yang dinyatakan.
 
 ## Dokumentasi dan kontak
 
